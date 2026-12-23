@@ -44,3 +44,5 @@ Full-stack ticket resale platform built with React, Vite, Express, MongoDB, and 
 - Purchases create transfer requests and require approval before ownership is updated.
 # RE_TIX
 # RE_TIX
+
+# Re-Tix
